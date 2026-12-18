@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Japa Daily",
+    "slug": "japa-daily",
+    "version": "1.0.0",
+    "scheme": "japadaily",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "app.japadaily.counter",
+      "allowBackup": false
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "icon": "./assets/icon.png",
+    "plugins": [
+      "./plugins/withVolumeKeys"
+    ]
+  }
+}
